@@ -1,0 +1,15 @@
+.git
+.env
+.env.*
+!.env.example
+frontend
+docs
+scripts
+*.db
+*.sqlite
+*.sqlite3
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+venv
