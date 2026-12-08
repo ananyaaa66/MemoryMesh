@@ -9,9 +9,20 @@ from fastapi.testclient import TestClient
 from sqlalchemy import Engine
 from sqlalchemy.orm import Session
 
+from app.core.config import get_settings
 from app.db.migrations import init_db
 from app.db.session import create_db_engine, get_db, get_session_factory
 from app.main import create_app
+
+
+@pytest.fixture(autouse=True)
+def _force_mock_llm_for_tests(monkeypatch: pytest.MonkeyPatch) -> Generator[None, None, None]:
+    """Ensure automated unit/integration tests run deterministically offline."""
+    monkeypatch.setenv("LLM_PROVIDER", "mock")
+    monkeypatch.setenv("MEMORYMESH_ENV", "test")
+    get_settings.cache_clear()
+    yield
+    get_settings.cache_clear()
 
 
 @pytest.fixture()
