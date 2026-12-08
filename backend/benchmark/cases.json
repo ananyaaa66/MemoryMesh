@@ -1,0 +1,1958 @@
+[
+  {
+    "id": "repl_01",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Server Alpha uses 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Server Alpha migrated to 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is Server Alpha running?",
+    "as_of": null,
+    "expected_answer": "3.12",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "repl_02",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Worker Node uses 3.9",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Worker Node migrated to 3.11",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is Worker Node running?",
+    "as_of": null,
+    "expected_answer": "3.11",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "repl_03",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Auth Service uses TLS 1.2",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Auth Service migrated to TLS 1.3",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is Auth Service running?",
+    "as_of": null,
+    "expected_answer": "TLS 1.3",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "repl_04",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Billing API uses v1.4",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Billing API migrated to v2.0",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is Billing API running?",
+    "as_of": null,
+    "expected_answer": "v2.0",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "repl_05",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Search Node uses v2.1",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Search Node migrated to v2.4",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is Search Node running?",
+    "as_of": null,
+    "expected_answer": "v2.4",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "repl_06",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Cache Proxy uses Redis 6.2",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Cache Proxy migrated to Redis 7.2",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is Cache Proxy running?",
+    "as_of": null,
+    "expected_answer": "Redis 7.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "repl_07",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Primary DB uses PostgreSQL 14",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Primary DB migrated to PostgreSQL 16",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is Primary DB running?",
+    "as_of": null,
+    "expected_answer": "PostgreSQL 16",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "repl_08",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Metrics Collector uses v0.9",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Metrics Collector migrated to v1.2",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What was Metrics Collector running as of 2026-01-06?",
+    "as_of": "2026-01-06T10:00:00+00:00",
+    "expected_answer": "v0.9",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": true
+  },
+  {
+    "id": "repl_09",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Ingress Router uses v1.8",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Ingress Router migrated to v2.2",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What was Ingress Router running as of 2026-01-06?",
+    "as_of": "2026-01-06T10:00:00+00:00",
+    "expected_answer": "v1.8",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": true
+  },
+  {
+    "id": "repl_10",
+    "category": "simple_replacement",
+    "facts_sequence": [
+      {
+        "text": "Batch Runner uses 3.11",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Batch Runner migrated to 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-11T10:00:00+00:00",
+        "observed_at": "2026-01-11T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What was Batch Runner running as of 2026-01-06?",
+    "as_of": "2026-01-06T10:00:00+00:00",
+    "expected_answer": "3.11",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": true
+  },
+  {
+    "id": "ref_01",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "App Server 1 uses Python 3.12",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "App Server 1 uses Python 3.12.4",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is App Server 1 running?",
+    "expected_answer": "3.12.4",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ref_02",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "App Server 2 uses Python 3.11",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "App Server 2 uses Python 3.11.9",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is App Server 2 running?",
+    "expected_answer": "3.11.9",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ref_03",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "Ledger DB uses PostgreSQL 16",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Ledger DB uses PostgreSQL 16.3",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Ledger DB running?",
+    "expected_answer": "PostgreSQL 16.3",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ref_04",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "Cache Store uses Redis 7",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Cache Store uses Redis 7.2",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Cache Store running?",
+    "expected_answer": "Redis 7.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ref_05",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "Edge Gateway uses v2.1",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Edge Gateway uses v2.1.5",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Edge Gateway running?",
+    "expected_answer": "v2.1.5",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ref_06",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "Scheduler uses v3.0",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Scheduler uses v3.0.2",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Scheduler running?",
+    "expected_answer": "v3.0.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ref_07",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "Queue Broker uses v1.4",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Queue Broker uses v1.4.8",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Queue Broker running?",
+    "expected_answer": "v1.4.8",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ref_08",
+    "category": "refinement_modify",
+    "facts_sequence": [
+      {
+        "text": "Analytics DB uses MySQL 8.0",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Analytics DB uses MySQL 8.0.36",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-01T10:00:30+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Analytics DB running?",
+    "expected_answer": "MySQL 8.0.36",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ctx_01",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Web Service uses 3.12",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "prod"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Web Service uses 3.11",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "staging"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Web Service running?",
+    "query_context": {
+      "env": "staging"
+    },
+    "expected_answer": "3.11",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on env=staging"
+  },
+  {
+    "id": "ctx_02",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Orders API uses v2.4",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "prod"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Orders API uses v2.5",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "qa"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Orders API running?",
+    "query_context": {
+      "env": "qa"
+    },
+    "expected_answer": "v2.5",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on env=qa"
+  },
+  {
+    "id": "ctx_03",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Auth Node uses TLS 1.3",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "region": "EU"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Auth Node uses TLS 1.2",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "region": "US"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Auth Node running?",
+    "query_context": {
+      "region": "US"
+    },
+    "expected_answer": "TLS 1.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on region=US"
+  },
+  {
+    "id": "ctx_04",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Core DB uses PostgreSQL 16",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "tenant": "acme"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Core DB uses PostgreSQL 15",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "tenant": "globex"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Core DB running?",
+    "query_context": {
+      "tenant": "globex"
+    },
+    "expected_answer": "PostgreSQL 15",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on tenant=globex"
+  },
+  {
+    "id": "ctx_05",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Worker Pool uses 3.12",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "prod"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Worker Pool uses 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "dev"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Worker Pool running?",
+    "query_context": {
+      "env": "dev"
+    },
+    "expected_answer": "3.10",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on env=dev"
+  },
+  {
+    "id": "ctx_06",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Stream Processor uses v1.9",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "region": "us-east"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Stream Processor uses v2.0",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "region": "eu"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Stream Processor running?",
+    "query_context": {
+      "region": "eu"
+    },
+    "expected_answer": "v2.0",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on region=eu"
+  },
+  {
+    "id": "ctx_07",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Session Cache uses Redis 7.2",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "prod"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Session Cache uses Redis 7.0",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "env": "staging"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Session Cache running?",
+    "query_context": {
+      "env": "staging"
+    },
+    "expected_answer": "Redis 7.0",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on env=staging"
+  },
+  {
+    "id": "ctx_08",
+    "category": "context_coexistence",
+    "facts_sequence": [
+      {
+        "text": "Billing Worker uses v3.1",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "tenant": "enterprise"
+        },
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Billing Worker uses v3.2",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "context": {
+          "tenant": "sandbox"
+        },
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Billing Worker running?",
+    "query_context": {
+      "tenant": "sandbox"
+    },
+    "expected_answer": "v3.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "note": "Context split on tenant=sandbox"
+  },
+  {
+    "id": "rej_01",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "Prod Server uses 3.12",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Prod Server is on 3.9",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is Prod Server running?",
+    "expected_answer": "3.12",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "rej_02",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "Payments DB uses PostgreSQL 16",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Payments DB is on PostgreSQL 12",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is Payments DB running?",
+    "expected_answer": "PostgreSQL 16",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "rej_03",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "Edge Proxy uses TLS 1.3",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Edge Proxy is on TLS 1.0",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is Edge Proxy running?",
+    "expected_answer": "TLS 1.3",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "rej_04",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "Search Index uses v3.4",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Search Index is on v1.0",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is Search Index running?",
+    "expected_answer": "v3.4",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "rej_05",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "API Gateway uses v2.8",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "API Gateway is on v1.9",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is API Gateway running?",
+    "expected_answer": "v2.8",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "rej_06",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "Worker Host uses 3.11",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Worker Host is on 3.7",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is Worker Host running?",
+    "expected_answer": "3.11",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "rej_07",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "Auth Core uses v4.1",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Auth Core is on v2.0",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is Auth Core running?",
+    "expected_answer": "v4.1",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "rej_08",
+    "category": "trust_reject",
+    "facts_sequence": [
+      {
+        "text": "Queue Node uses Redis 7.2",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Queue Node is on Redis 5.0",
+        "source": "Slack #ops-random",
+        "source_kind": "chat",
+        "observed_at": "2026-01-01T10:00:15+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "REJECT"
+    ],
+    "query": "What is Queue Node running?",
+    "expected_answer": "Redis 7.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "ooo_01",
+    "category": "out_of_order_timestamps",
+    "facts_sequence": [
+      {
+        "text": "Legacy Host uses 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-21T10:00:00+00:00",
+        "observed_at": "2026-01-21T10:00:00+00:00"
+      },
+      {
+        "text": "Legacy Host uses 3.8",
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-26T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What was Legacy Host running as of 2026-01-11?",
+    "as_of": "2026-01-11T10:00:00+00:00",
+    "expected_answer": "3.8",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": true
+  },
+  {
+    "id": "ooo_02",
+    "category": "out_of_order_timestamps",
+    "facts_sequence": [
+      {
+        "text": "Archive DB uses PostgreSQL 16",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-21T10:00:00+00:00",
+        "observed_at": "2026-01-21T10:00:00+00:00"
+      },
+      {
+        "text": "Archive DB uses PostgreSQL 13",
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-26T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Archive DB running now?",
+    "as_of": null,
+    "expected_answer": "PostgreSQL 16",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "ooo_03",
+    "category": "out_of_order_timestamps",
+    "facts_sequence": [
+      {
+        "text": "Mail Relay uses TLS 1.3",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-21T10:00:00+00:00",
+        "observed_at": "2026-01-21T10:00:00+00:00"
+      },
+      {
+        "text": "Mail Relay uses TLS 1.1",
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-26T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What was Mail Relay running as of 2026-01-11?",
+    "as_of": "2026-01-11T10:00:00+00:00",
+    "expected_answer": "TLS 1.1",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": true
+  },
+  {
+    "id": "ooo_04",
+    "category": "out_of_order_timestamps",
+    "facts_sequence": [
+      {
+        "text": "ETL Runner uses v2.5",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-21T10:00:00+00:00",
+        "observed_at": "2026-01-21T10:00:00+00:00"
+      },
+      {
+        "text": "ETL Runner uses v1.2",
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-26T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is ETL Runner running now?",
+    "as_of": null,
+    "expected_answer": "v2.5",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "ooo_05",
+    "category": "out_of_order_timestamps",
+    "facts_sequence": [
+      {
+        "text": "Vault Node uses v1.15",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-21T10:00:00+00:00",
+        "observed_at": "2026-01-21T10:00:00+00:00"
+      },
+      {
+        "text": "Vault Node uses v1.8",
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-26T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What was Vault Node running as of 2026-01-11?",
+    "as_of": "2026-01-11T10:00:00+00:00",
+    "expected_answer": "v1.8",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": true
+  },
+  {
+    "id": "ooo_06",
+    "category": "out_of_order_timestamps",
+    "facts_sequence": [
+      {
+        "text": "Sync Agent uses v3.2",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-21T10:00:00+00:00",
+        "observed_at": "2026-01-21T10:00:00+00:00"
+      },
+      {
+        "text": "Sync Agent uses v2.0",
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-26T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "COEXIST"
+    ],
+    "query": "What is Sync Agent running now?",
+    "as_of": null,
+    "expected_answer": "v3.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false,
+    "is_time_travel": false
+  },
+  {
+    "id": "tie_01",
+    "category": "ties_disputed",
+    "facts_sequence": [
+      {
+        "text": "Main DB uses PostgreSQL 15",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Main DB uses PostgreSQL 16",
+        "source": "Bob",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:20+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "DISPUTED"
+    ],
+    "query": "What is disputed?",
+    "expected_answer": "Main DB",
+    "expected_stale_count": 0,
+    "expected_contradiction": true
+  },
+  {
+    "id": "tie_02",
+    "category": "ties_disputed",
+    "facts_sequence": [
+      {
+        "text": "Redis Cluster uses Redis 7.0",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Redis Cluster uses Redis 7.2",
+        "source": "Bob",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:20+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "DISPUTED"
+    ],
+    "query": "What is disputed?",
+    "expected_answer": "Redis Cluster",
+    "expected_stale_count": 0,
+    "expected_contradiction": true
+  },
+  {
+    "id": "tie_03",
+    "category": "ties_disputed",
+    "facts_sequence": [
+      {
+        "text": "Token Service uses v2.1",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Token Service uses v2.2",
+        "source": "Bob",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:20+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "DISPUTED"
+    ],
+    "query": "What is disputed?",
+    "expected_answer": "Token Service",
+    "expected_stale_count": 0,
+    "expected_contradiction": true
+  },
+  {
+    "id": "tie_04",
+    "category": "ties_disputed",
+    "facts_sequence": [
+      {
+        "text": "ML Worker uses 3.10",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "ML Worker uses 3.11",
+        "source": "Bob",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:20+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "DISPUTED"
+    ],
+    "query": "What is disputed?",
+    "expected_answer": "ML Worker",
+    "expected_stale_count": 0,
+    "expected_contradiction": true
+  },
+  {
+    "id": "tie_05",
+    "category": "ties_disputed",
+    "facts_sequence": [
+      {
+        "text": "Edge Ingress uses TLS 1.2",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Edge Ingress uses TLS 1.3",
+        "source": "Bob",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:20+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "DISPUTED"
+    ],
+    "query": "What is disputed?",
+    "expected_answer": "Edge Ingress",
+    "expected_stale_count": 0,
+    "expected_contradiction": true
+  },
+  {
+    "id": "tie_06",
+    "category": "ties_disputed",
+    "facts_sequence": [
+      {
+        "text": "Billing DB uses MySQL 8.0",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Billing DB uses MySQL 8.4",
+        "source": "Bob",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:20+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "DISPUTED"
+    ],
+    "query": "What is disputed?",
+    "expected_answer": "Billing DB",
+    "expected_stale_count": 0,
+    "expected_contradiction": true
+  },
+  {
+    "id": "dup_01",
+    "category": "duplicates_corroboration",
+    "facts_sequence": [
+      {
+        "text": "Node One uses 3.12",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Node One runs 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Node One running?",
+    "expected_answer": "3.12",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dup_02",
+    "category": "duplicates_corroboration",
+    "facts_sequence": [
+      {
+        "text": "Node Two uses PostgreSQL 16",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Node Two runs PostgreSQL 16",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Node Two running?",
+    "expected_answer": "PostgreSQL 16",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dup_03",
+    "category": "duplicates_corroboration",
+    "facts_sequence": [
+      {
+        "text": "Node Three uses TLS 1.3",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Node Three runs TLS 1.3",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Node Three running?",
+    "expected_answer": "TLS 1.3",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dup_04",
+    "category": "duplicates_corroboration",
+    "facts_sequence": [
+      {
+        "text": "Node Four uses Redis 7.2",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Node Four runs Redis 7.2",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Node Four running?",
+    "expected_answer": "Redis 7.2",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dup_05",
+    "category": "duplicates_corroboration",
+    "facts_sequence": [
+      {
+        "text": "Node Five uses v2.4",
+        "source": "Alice",
+        "source_kind": "human",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "text": "Node Five runs v2.4",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "observed_at": "2026-01-02T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "MODIFY"
+    ],
+    "query": "What is Node Five running?",
+    "expected_answer": "v2.4",
+    "expected_stale_count": 0,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_01",
+    "category": "dependency_depth_1",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 1 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 1_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 1 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 1_1",
+    "expected_stale_count": 1,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_02",
+    "category": "dependency_depth_2",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 2 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 2_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 2_2",
+          "attribute": "runtime_check",
+          "value": "hop-2-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:20+00:00",
+        "observed_at": "2026-01-01T10:00:20+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 2 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 2_1",
+    "expected_stale_count": 2,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_03",
+    "category": "dependency_depth_3",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 3 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 3_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 3_2",
+          "attribute": "runtime_check",
+          "value": "hop-2-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:20+00:00",
+        "observed_at": "2026-01-01T10:00:20+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 3_3",
+          "attribute": "runtime_check",
+          "value": "hop-3-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:30+00:00",
+        "observed_at": "2026-01-01T10:00:30+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 3 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 3_1",
+    "expected_stale_count": 3,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_04",
+    "category": "dependency_depth_1",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 4 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 4_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 4 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 4_1",
+    "expected_stale_count": 1,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_05",
+    "category": "dependency_depth_2",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 5 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 5_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 5_2",
+          "attribute": "runtime_check",
+          "value": "hop-2-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:20+00:00",
+        "observed_at": "2026-01-01T10:00:20+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 5 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 5_1",
+    "expected_stale_count": 2,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_06",
+    "category": "dependency_depth_3",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 6 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 6_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 6_2",
+          "attribute": "runtime_check",
+          "value": "hop-2-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:20+00:00",
+        "observed_at": "2026-01-01T10:00:20+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 6_3",
+          "attribute": "runtime_check",
+          "value": "hop-3-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:30+00:00",
+        "observed_at": "2026-01-01T10:00:30+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 6 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 6_1",
+    "expected_stale_count": 3,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_07",
+    "category": "dependency_depth_1",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 7 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 7_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 7 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 7_1",
+    "expected_stale_count": 1,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_08",
+    "category": "dependency_depth_2",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 8 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 8_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 8_2",
+          "attribute": "runtime_check",
+          "value": "hop-2-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:20+00:00",
+        "observed_at": "2026-01-01T10:00:20+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 8 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 8_1",
+    "expected_stale_count": 2,
+    "expected_contradiction": false
+  },
+  {
+    "id": "dep_09",
+    "category": "dependency_depth_3",
+    "facts_sequence": [
+      {
+        "text": "Core Runtime 9 uses Python 3.10",
+        "source": "Terraform Config",
+        "source_kind": "config",
+        "valid_from": "2026-01-01T10:00:00+00:00",
+        "observed_at": "2026-01-01T10:00:00+00:00"
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 9_1",
+          "attribute": "runtime_check",
+          "value": "hop-1-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:10+00:00",
+        "observed_at": "2026-01-01T10:00:10+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 9_2",
+          "attribute": "runtime_check",
+          "value": "hop-2-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:20+00:00",
+        "observed_at": "2026-01-01T10:00:20+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "claim": {
+          "subject": "Dependent Job 9_3",
+          "attribute": "runtime_check",
+          "value": "hop-3-ok"
+        },
+        "source": "Architecture Runbook",
+        "source_kind": "document",
+        "valid_from": "2026-01-01T10:00:30+00:00",
+        "observed_at": "2026-01-01T10:00:30+00:00",
+        "depends_on_prev": true
+      },
+      {
+        "text": "Core Runtime 9 migrated to Python 3.12",
+        "source": "Fleet Monitor",
+        "source_kind": "monitoring",
+        "valid_from": "2026-01-06T10:00:00+00:00",
+        "observed_at": "2026-01-06T10:00:00+00:00"
+      }
+    ],
+    "expected_decisions": [
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "CREATE",
+      "REPLACE"
+    ],
+    "query": "What is stale?",
+    "expected_answer": "Dependent Job 9_1",
+    "expected_stale_count": 3,
+    "expected_contradiction": false
+  }
+]

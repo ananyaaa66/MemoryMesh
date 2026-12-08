@@ -388,3 +388,21 @@ def demo_reset(db: Session = Depends(get_db)) -> dict[str, Any]:
     append_event(db, EventType.SYSTEM_RESET, {"reason": "User reset workspace"}, at=datetime.now(timezone.utc), publish=True)
     db.commit()
     return {"status": "reset"}
+
+
+@router.get("/benchmark/results", tags=["benchmark"])
+def get_benchmark_results() -> dict[str, Any]:
+    """Return latest benchmark results (running deterministic mock suite if not yet cached)."""
+    from benchmark.run import RESULTS_PATH, run_benchmark
+
+    if RESULTS_PATH.exists():
+        return json.loads(RESULTS_PATH.read_text(encoding="utf-8"))
+    return run_benchmark(use_mock=True, save=True)
+
+
+@router.post("/benchmark/run", tags=["benchmark"])
+def run_benchmark_endpoint(use_mock: bool = Query(default=True)) -> dict[str, Any]:
+    """Execute the 60-case benchmark against B1 & B2 baselines and persist results.json."""
+    from benchmark.run import run_benchmark
+
+    return run_benchmark(use_mock=use_mock, save=True)

@@ -1,0 +1,1233 @@
+{
+  "generated_at": "2026-12-08T13:47:56.987121+00:00",
+  "provider": "mock",
+  "total_cases": 60,
+  "systems": [
+    {
+      "system": "MemoryMesh",
+      "total_cases": 60,
+      "decision_accuracy": 100.0,
+      "stale_answer_rate": 0.0,
+      "contradiction_precision": 100.0,
+      "contradiction_recall": 100.0,
+      "dependency_staleness_recall": 100.0,
+      "time_travel_accuracy": 100.0,
+      "avg_latency_ms": 44.77,
+      "llm_calls_per_100_facts": 0.0
+    },
+    {
+      "system": "B1: Naive Append + Embedding",
+      "total_cases": 60,
+      "decision_accuracy": 0.0,
+      "stale_answer_rate": 58.3,
+      "contradiction_precision": 0.0,
+      "contradiction_recall": 0.0,
+      "dependency_staleness_recall": 0.0,
+      "time_travel_accuracy": 50.0,
+      "avg_latency_ms": 0.31,
+      "llm_calls_per_100_facts": 0.0
+    },
+    {
+      "system": "B2: Latest-Write-Wins",
+      "total_cases": 60,
+      "decision_accuracy": 31.7,
+      "stale_answer_rate": 48.3,
+      "contradiction_precision": 0.0,
+      "contradiction_recall": 0.0,
+      "dependency_staleness_recall": 0.0,
+      "time_travel_accuracy": 50.0,
+      "avg_latency_ms": 0.04,
+      "llm_calls_per_100_facts": 0.0
+    }
+  ],
+  "by_category": [
+    {
+      "category": "simple_replacement",
+      "count": 10,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 70.0
+    },
+    {
+      "category": "refinement_modify",
+      "count": 8,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "context_coexistence",
+      "count": 8,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "trust_reject",
+      "count": 8,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "out_of_order_timestamps",
+      "count": 6,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "ties_disputed",
+      "count": 6,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "duplicates_corroboration",
+      "count": 5,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "dependency_depth_1",
+      "count": 3,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "dependency_depth_2",
+      "count": 3,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    },
+    {
+      "category": "dependency_depth_3",
+      "count": 3,
+      "memorymesh_accuracy": 100.0,
+      "b1_naive_accuracy": 0.0,
+      "b2_lww_accuracy": 0.0
+    }
+  ],
+  "case_results": [
+    {
+      "id": "repl_01",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "3.12",
+      "actual_answer": "Server Alpha python_version is '3.12' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_02",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "3.11",
+      "actual_answer": "Worker Node python_version is '3.11' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_03",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "TLS 1.3",
+      "actual_answer": "Auth Service tls_mode is 'TLS 1.3' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_04",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "v2.0",
+      "actual_answer": "Billing API version is 'v2.0' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_05",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "v2.4",
+      "actual_answer": "Search Node version is 'v2.4' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_06",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Redis 7.2",
+      "actual_answer": "Cache Proxy engine_version is 'Redis 7.2' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_07",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "PostgreSQL 16",
+      "actual_answer": "Primary DB engine_version is 'PostgreSQL 16' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_08",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "v0.9",
+      "actual_answer": "As of 2026-01-06, Metrics Collector version was 'v0.9' (status=current, confidence=0.95).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_09",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "v1.8",
+      "actual_answer": "As of 2026-01-06, Ingress Router version was 'v1.8' (status=current, confidence=0.95).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "repl_10",
+      "category": "simple_replacement",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "3.11",
+      "actual_answer": "As of 2026-01-06, Batch Runner python_version was '3.11' (status=current, confidence=0.95).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_01",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "3.12.4",
+      "actual_answer": "App Server 1 python_version is '3.12.4' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_02",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "3.11.9",
+      "actual_answer": "App Server 2 python_version is '3.11.9' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_03",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "PostgreSQL 16.3",
+      "actual_answer": "Ledger DB engine_version is 'PostgreSQL 16.3' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_04",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "Redis 7.2",
+      "actual_answer": "Cache Store engine_version is 'Redis 7.2' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_05",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "v2.1.5",
+      "actual_answer": "Edge Gateway version is 'v2.1.5' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_06",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "v3.0.2",
+      "actual_answer": "Scheduler version is 'v3.0.2' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_07",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "v1.4.8",
+      "actual_answer": "Queue Broker version is 'v1.4.8' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ref_08",
+      "category": "refinement_modify",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "MySQL 8.0.36",
+      "actual_answer": "Analytics DB engine_version is 'MySQL 8.0.36' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_01",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "3.11",
+      "actual_answer": "Web Service python_version [env=staging] is '3.11' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_02",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "v2.5",
+      "actual_answer": "Orders API version [env=qa] is 'v2.5' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_03",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "TLS 1.2",
+      "actual_answer": "Auth Node tls_mode [region=US] is 'TLS 1.2' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_04",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "PostgreSQL 15",
+      "actual_answer": "Core DB engine_version [tenant=globex] is 'PostgreSQL 15' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_05",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "3.10",
+      "actual_answer": "Worker Pool python_version [env=dev] is '3.10' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_06",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "v2.0",
+      "actual_answer": "Stream Processor version [region=eu] is 'v2.0' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_07",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "Redis 7.0",
+      "actual_answer": "Session Cache engine_version [env=staging] is 'Redis 7.0' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ctx_08",
+      "category": "context_coexistence",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "v3.2",
+      "actual_answer": "Billing Worker version [tenant=sandbox] is 'v3.2' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_01",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "3.12",
+      "actual_answer": "Prod Server python_version is '3.12' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_02",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "PostgreSQL 16",
+      "actual_answer": "Payments DB engine_version is 'PostgreSQL 16' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_03",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "TLS 1.3",
+      "actual_answer": "Edge Proxy tls_mode is 'TLS 1.3' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_04",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "v3.4",
+      "actual_answer": "Search Index version is 'v3.4' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_05",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "v2.8",
+      "actual_answer": "API Gateway version is 'v2.8' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_06",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "3.11",
+      "actual_answer": "Worker Host python_version is '3.11' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_07",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "v4.1",
+      "actual_answer": "Auth Core version is 'v4.1' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "rej_08",
+      "category": "trust_reject",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "REJECT"
+      ],
+      "expected_answer": "Redis 7.2",
+      "actual_answer": "Queue Node engine_version is 'Redis 7.2' (status=current, confidence=0.95, source=Terraform Config).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ooo_01",
+      "category": "out_of_order_timestamps",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "3.8",
+      "actual_answer": "As of 2026-01-11, Legacy Host python_version was '3.8' (status=current, confidence=0.85).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ooo_02",
+      "category": "out_of_order_timestamps",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "PostgreSQL 16",
+      "actual_answer": "Archive DB engine_version is 'PostgreSQL 16' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ooo_03",
+      "category": "out_of_order_timestamps",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "TLS 1.1",
+      "actual_answer": "As of 2026-01-11, Mail Relay tls_mode was 'TLS 1.1' (status=current, confidence=0.85).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ooo_04",
+      "category": "out_of_order_timestamps",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "v2.5",
+      "actual_answer": "ETL Runner version is 'v2.5' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ooo_05",
+      "category": "out_of_order_timestamps",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "v1.8",
+      "actual_answer": "As of 2026-01-11, Vault Node version was 'v1.8' (status=current, confidence=0.85).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "ooo_06",
+      "category": "out_of_order_timestamps",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "COEXIST"
+      ],
+      "expected_answer": "v3.2",
+      "actual_answer": "Sync Agent version is 'v3.2' (status=current, confidence=0.95, source=Fleet Monitor).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "tie_01",
+      "category": "ties_disputed",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "expected_answer": "Main DB",
+      "actual_answer": "Found 2 disputed memory item(s): Main DB engine_version=PostgreSQL 16 (Bob); Main DB engine_version=PostgreSQL 15 (Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "tie_02",
+      "category": "ties_disputed",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "expected_answer": "Redis Cluster",
+      "actual_answer": "Found 2 disputed memory item(s): Redis Cluster engine_version=Redis 7.2 (Bob); Redis Cluster engine_version=Redis 7.0 (Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "tie_03",
+      "category": "ties_disputed",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "expected_answer": "Token Service",
+      "actual_answer": "Found 2 disputed memory item(s): Token Service version=v2.2 (Bob); Token Service version=v2.1 (Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "tie_04",
+      "category": "ties_disputed",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "expected_answer": "ML Worker",
+      "actual_answer": "Found 2 disputed memory item(s): ML Worker python_version=3.11 (Bob); ML Worker python_version=3.10 (Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "tie_05",
+      "category": "ties_disputed",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "expected_answer": "Edge Ingress",
+      "actual_answer": "Found 2 disputed memory item(s): Edge Ingress tls_mode=TLS 1.3 (Bob); Edge Ingress tls_mode=TLS 1.2 (Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "tie_06",
+      "category": "ties_disputed",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "DISPUTED"
+      ],
+      "expected_answer": "Billing DB",
+      "actual_answer": "Found 2 disputed memory item(s): Billing DB engine_version=MySQL 8.4 (Bob); Billing DB engine_version=MySQL 8.0 (Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "dup_01",
+      "category": "duplicates_corroboration",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "3.12",
+      "actual_answer": "Node One python_version is '3.12' (status=current, confidence=0.87, source=Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "dup_02",
+      "category": "duplicates_corroboration",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "PostgreSQL 16",
+      "actual_answer": "Node Two engine_version is 'PostgreSQL 16' (status=current, confidence=0.87, source=Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "dup_03",
+      "category": "duplicates_corroboration",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "TLS 1.3",
+      "actual_answer": "Node Three tls_mode is 'TLS 1.3' (status=current, confidence=0.87, source=Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "dup_04",
+      "category": "duplicates_corroboration",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "Redis 7.2",
+      "actual_answer": "Node Four engine_version is 'Redis 7.2' (status=current, confidence=0.87, source=Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "dup_05",
+      "category": "duplicates_corroboration",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "MODIFY"
+      ],
+      "expected_answer": "v2.4",
+      "actual_answer": "Node Five version is 'v2.4' (status=current, confidence=0.87, source=Alice).",
+      "expected_stale_count": 0,
+      "actual_stale_count": 0,
+      "diff_note": null
+    },
+    {
+      "id": "dep_01",
+      "category": "dependency_depth_1",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 1_1",
+      "actual_answer": "Found 1 stale memory item(s): Dependent Job 1_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 1,
+      "actual_stale_count": 1,
+      "diff_note": null
+    },
+    {
+      "id": "dep_02",
+      "category": "dependency_depth_2",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 2_1",
+      "actual_answer": "Found 2 stale memory item(s): Dependent Job 2_2 (runtime_check=hop-2-ok); Dependent Job 2_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 2,
+      "actual_stale_count": 2,
+      "diff_note": null
+    },
+    {
+      "id": "dep_03",
+      "category": "dependency_depth_3",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 3_1",
+      "actual_answer": "Found 3 stale memory item(s): Dependent Job 3_3 (runtime_check=hop-3-ok); Dependent Job 3_2 (runtime_check=hop-2-ok); Dependent Job 3_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 3,
+      "actual_stale_count": 3,
+      "diff_note": null
+    },
+    {
+      "id": "dep_04",
+      "category": "dependency_depth_1",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 4_1",
+      "actual_answer": "Found 1 stale memory item(s): Dependent Job 4_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 1,
+      "actual_stale_count": 1,
+      "diff_note": null
+    },
+    {
+      "id": "dep_05",
+      "category": "dependency_depth_2",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 5_1",
+      "actual_answer": "Found 2 stale memory item(s): Dependent Job 5_2 (runtime_check=hop-2-ok); Dependent Job 5_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 2,
+      "actual_stale_count": 2,
+      "diff_note": null
+    },
+    {
+      "id": "dep_06",
+      "category": "dependency_depth_3",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 6_1",
+      "actual_answer": "Found 3 stale memory item(s): Dependent Job 6_3 (runtime_check=hop-3-ok); Dependent Job 6_2 (runtime_check=hop-2-ok); Dependent Job 6_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 3,
+      "actual_stale_count": 3,
+      "diff_note": null
+    },
+    {
+      "id": "dep_07",
+      "category": "dependency_depth_1",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 7_1",
+      "actual_answer": "Found 1 stale memory item(s): Dependent Job 7_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 1,
+      "actual_stale_count": 1,
+      "diff_note": null
+    },
+    {
+      "id": "dep_08",
+      "category": "dependency_depth_2",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 8_1",
+      "actual_answer": "Found 2 stale memory item(s): Dependent Job 8_2 (runtime_check=hop-2-ok); Dependent Job 8_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 2,
+      "actual_stale_count": 2,
+      "diff_note": null
+    },
+    {
+      "id": "dep_09",
+      "category": "dependency_depth_3",
+      "passed": true,
+      "expected_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "actual_decisions": [
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "CREATE",
+        "REPLACE"
+      ],
+      "expected_answer": "Dependent Job 9_1",
+      "actual_answer": "Found 3 stale memory item(s): Dependent Job 9_3 (runtime_check=hop-3-ok); Dependent Job 9_2 (runtime_check=hop-2-ok); Dependent Job 9_1 (runtime_check=hop-1-ok).",
+      "expected_stale_count": 3,
+      "actual_stale_count": 3,
+      "diff_note": null
+    }
+  ]
+}
