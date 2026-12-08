@@ -52,6 +52,10 @@ class AnthropicProvider(BaseLLMProvider):
                 response = client.post(self.API_URL, headers=headers, json=payload)
                 response.raise_for_status()
                 data = response.json()
+        except httpx.HTTPStatusError as exc:
+            raise LLMProviderError(
+                f"Anthropic API request failed ({exc.response.status_code}): {exc.response.text}"
+            ) from exc
         except httpx.HTTPError as exc:
             raise LLMProviderError(f"Anthropic API request failed: {exc}") from exc
 
