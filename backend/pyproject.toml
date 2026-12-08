@@ -1,0 +1,9 @@
+[project]
+name = "memorymesh-backend"
+version = "0.1.0"
+description = "Conflict-aware bi-temporal long-term memory system for AI agents"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
