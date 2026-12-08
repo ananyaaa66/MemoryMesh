@@ -11,13 +11,15 @@ from fastapi.middleware.cors import CORSMiddleware
 from app import __version__
 from app.api.routes import router as api_router
 from app.core.config import get_settings
+from app.core.sse import sse_broadcaster
 from app.db.migrations import init_db
 
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
-    """Initialize database schema on startup."""
+    """Initialize database schema and SSE broadcaster on startup."""
     init_db()
+    sse_broadcaster.ensure_registered()
     yield
 
 
