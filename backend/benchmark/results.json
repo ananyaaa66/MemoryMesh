@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:47:56.987121+00:00",
+  "generated_at": "2026-12-08T16:26:31.813033+00:00",
   "provider": "mock",
   "total_cases": 60,
   "systems": [
@@ -12,7 +12,7 @@
       "contradiction_recall": 100.0,
       "dependency_staleness_recall": 100.0,
       "time_travel_accuracy": 100.0,
-      "avg_latency_ms": 44.77,
+      "avg_latency_ms": 31.78,
       "llm_calls_per_100_facts": 0.0
     },
     {
@@ -24,7 +24,7 @@
       "contradiction_recall": 0.0,
       "dependency_staleness_recall": 0.0,
       "time_travel_accuracy": 50.0,
-      "avg_latency_ms": 0.31,
+      "avg_latency_ms": 0.22,
       "llm_calls_per_100_facts": 0.0
     },
     {
